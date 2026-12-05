@@ -62,8 +62,8 @@ classifiers=[
 [project.optional-dependencies]
 # Ensure wheel is upgraded... ref Github Issue #257
 dev = [
-  "hatch>=1.16.5",
-  "hatchling>=1.29.0",
+  "hatch>=1.18.2",
+  "hatchling>=1.32.0",
   "pytest>=9.0.1",
   "pre-commit>=4.5.1",
   "black==26.1.0",

@@ -6,6 +6,11 @@
 - Summary:
     - To be determined
 
+## Version: 0.9.20
+
+- Summary:
+    - Fix outdated `hatch` package which bombed out while uploading pypi packages in CI/CD
+
 ## Version: 0.9.19
 
 - Summary:
