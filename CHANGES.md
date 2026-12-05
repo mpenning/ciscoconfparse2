@@ -6,10 +6,11 @@
 - Summary:
     - To be determined
 
-## Version: 0.9.20
+## Version: 0.9.21
 
 - Summary:
-    - Fix outdated `hatch` package which bombed out while uploading pypi packages in CI/CD
+    - Fix outdated `hatch` package
+    - Fix outdated `gh-action-pypi-publish` package which bombed out while uploading pypi packages in CI/CD
 
 ## Version: 0.9.19
 
