@@ -6,11 +6,12 @@
 - Summary:
     - To be determined
 
-## Version: 0.9.21
+## Version: 0.9.22
 
 - Summary:
+    - Update `gh-action-pypi-publish` package
     - Fix outdated `hatch` package
-    - Fix outdated `gh-action-pypi-publish` package which bombed out while uploading pypi packages in CI/CD
+    - Fix `pyproject.toml` to build the package correctly via updates to `hatchling`
 
 ## Version: 0.9.19
 
