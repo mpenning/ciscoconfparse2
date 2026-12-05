@@ -6,6 +6,19 @@
 - Summary:
     - To be determined
 
+## Version: 0.9.19
+
+- Summary:
+    - This is mostly just a dependencies update; there's one fixed CVE (`dnspython` CVE-2026-114605) but there's no active exploits or even proof of concept code as of 2026-12-05
+    - Fixing CVE-2026-114605 means the minimum ciscoconfparse2 Python version is now **Python 3.11**
+    - Fix log-standing bug where `ciscoconfparse2` would reconfigure `loguru` by default; this is a bad idea for a library and by default `ciscoconfparse2` now leaves the `loguru` logging configuration unchanged (ref: [`loguru` issue #534](https://github.com/Delgan/loguru/issues/534#issuecomment-1705167464))
+    - Update `attrs` dependency to 26.1.0
+    - Update `dnspython` dependency to 2.9.2
+    - Update `traitlets` dependency to 5.16.1
+    - Update `pyparsing` dependency to 3.3.3
+    - Update `typeguard` dependency to 4.6.1
+    - Update `loguru` dependency to 0.8.0
+
 ## Version: 0.9.18
 
 - Summary:

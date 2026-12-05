@@ -271,7 +271,8 @@ def initialize_ciscoconfparse2(read_only=False, debug=0) -> tuple[dict[str, str]
     # Re-configure loguru... not a perfect solution, but this should be good enough
     #     Ref Github Issue #281
     if globals_dict.get("ACTIVE_LOGURU_HANDLERS", None) is None:
-        active_loguru_handlers = configure_loguru(read_only=read_only, active_handlers=None, debug=debug)
+        # By default use loguru defaults...
+        active_loguru_handlers = logger
     else:
         active_loguru_handlers = configure_loguru(
             read_only=read_only,

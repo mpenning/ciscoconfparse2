@@ -227,6 +227,8 @@ def ccp_logger_control(
     Example
     -------
     """
+    logger.critical("HERE")
+    raise Exception("")
 
     msg = f"ccp_logger_control() was called with sink='{sink}', action='{action}', enqueue={enqueue}, level='{level}', read_only={read_only}, colorize={colorize}, active_handlers={active_handlers}, debug={debug}"
     if debug > 0:
