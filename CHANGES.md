@@ -6,7 +6,7 @@
 - Summary:
     - To be determined
 
-## Version: 0.9.22
+## Version: 0.9.23
 
 - Summary:
     - Update `gh-action-pypi-publish` package

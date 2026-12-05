@@ -107,8 +107,6 @@ scheme = "standard"
 [tool.hatch.metadata]
 allow-direct-references = false
 
-[tool.hatch.metadata.hooks.fancy-pypi-readme]
-
 [tool.hatch.build.targets.sdist]
 exclude = [
   "/.github",
