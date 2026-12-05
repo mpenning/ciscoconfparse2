@@ -6,12 +6,13 @@
 - Summary:
     - To be determined
 
-## Version: 0.9.23
+## Version: 0.9.24
 
 - Summary:
     - Update `gh-action-pypi-publish` package
     - Fix outdated `hatch` package
     - Fix `pyproject.toml` to build the package correctly via updates to `hatchling`
+    - Remove CI/CD sonarcloud scanner
 
 ## Version: 0.9.19
 
